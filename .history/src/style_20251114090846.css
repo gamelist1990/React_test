@@ -1,0 +1,21 @@
+.main {
+    text-align: center;
+    margin-top: 50px;
+    color: #c1aded;
+}
+
+
+.main-button {
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #4caf50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.main-button:hover {
+    background-color: #45a049;
+}
+
